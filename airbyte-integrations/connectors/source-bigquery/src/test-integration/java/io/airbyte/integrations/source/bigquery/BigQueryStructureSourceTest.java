@@ -20,6 +20,8 @@ import org.junit.jupiter.api.Test;
 
 public class BigQueryStructureSourceTest extends AbstractBigQuerySourceTest {
 
+    // Hi there!
+
   @Override
   protected void createTable(String datasetId) throws SQLException {
     database.execute(
